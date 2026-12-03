@@ -1,5 +1,5 @@
 {
-  "buildCommand": "pip install pygbag && python -m pygbag --build .",
+  "buildCommand": "python -m venv .venv && . .venv/bin/activate && pip install pygbag && python -m pygbag --build .",
   "outputDirectory": "build/web",
   "framework": null
 }

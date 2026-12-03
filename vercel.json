@@ -1,0 +1,5 @@
+{
+  "buildCommand": "pip install pygbag && python -m pygbag --build .",
+  "outputDirectory": "build/web",
+  "framework": null
+}
